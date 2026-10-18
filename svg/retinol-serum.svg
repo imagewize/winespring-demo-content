@@ -16,7 +16,7 @@
 <path d="M368 266 V196 Q368 130 400 130 Q432 130 432 196 V266 Z" fill="#C3B393"/>
 <path d="M368 266 V196 Q368 130 400 130 Q432 130 432 196 V266 Z" fill="url(#glassL)"/>
 <rect x="315.0" y="410" width="170" height="190" rx="6" fill="#F4EFE5" opacity=".94"/>
-<text x="400" y="459.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="4" font-weight="700" fill="#2F3A38" opacity=".7">MARIN</text>
+<text x="400" y="459.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="7.5" letter-spacing="2.5" font-weight="700" fill="#2F3A38" opacity=".7">WINESPRING</text>
 <line x1="386" y1="469.4" x2="414" y2="469.4" stroke="#2F3A38" opacity=".35"/>
 <text x="400" y="493.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#2F3A38">Retinol</text>
 <text x="400" y="517.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#2F3A38">Serum</text>

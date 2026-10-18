@@ -15,7 +15,7 @@
 <rect x="334" y="562" width="132" height="70" rx="12" fill="#FBF4EF"/>
 <rect x="334" y="562" width="132" height="70" rx="12" fill="url(#glassL)"/>
 <rect x="325.0" y="230" width="150" height="250" rx="6" fill="#FFF9F6" opacity=".94"/>
-<text x="400" y="295.0" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="4" font-weight="700" fill="#5A2F28" opacity=".7">MARIN</text>
+<text x="400" y="295.0" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" letter-spacing="2.5" font-weight="700" fill="#5A2F28" opacity=".7">WINESPRING</text>
 <line x1="386" y1="305.0" x2="414" y2="305.0" stroke="#5A2F28" opacity=".35"/>
 <text x="400" y="335.0" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#5A2F28">Clay</text>
 <text x="400" y="365.0" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#5A2F28">Mask</text>

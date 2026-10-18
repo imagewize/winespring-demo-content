@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Marin skincare placeholder packshots (800x800 SVG)."""
+"""Generate Winespring skincare placeholder packshots (800x800 SVG)."""
 import os, sys
 from xml.sax.saxutils import escape
 
@@ -25,8 +25,8 @@ def label(cx, y, w, h, name, sub, ink, paper, small=False):
     fs = 26 if not small else 20
     out = [f'<rect x="{cx - w / 2}" y="{y}" width="{w}" height="{h}" rx="6" fill="{paper}" opacity=".94"/>']
     ty = y + (h * 0.26)
-    out.append(f'<text x="{cx}" y="{ty}" text-anchor="middle" font-family="{FONT}" font-size="{12 if not small else 10}" '
-               f'letter-spacing="4" font-weight="700" fill="{ink}" opacity=".7">MARIN</text>')
+    out.append(f'<text x="{cx}" y="{ty}" text-anchor="middle" font-family="{FONT}" font-size="{9 if not small else 7.5}" '
+               f'letter-spacing="2.5" font-weight="700" fill="{ink}" opacity=".7">WINESPRING</text>')
     out.append(f'<line x1="{cx - 14}" y1="{ty + 10}" x2="{cx + 14}" y2="{ty + 10}" stroke="{ink}" opacity=".35"/>')
     ny = ty + 14 + fs
     for ln in lines:

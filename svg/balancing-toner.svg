@@ -14,7 +14,7 @@
 <rect x="344" y="196" width="112" height="96" rx="10" fill="url(#glassL)"/>
 <g stroke="#000" opacity=".1" stroke-width="2"><line x1="356" y1="204" x2="356" y2="286"/><line x1="368" y1="204" x2="368" y2="286"/><line x1="380" y1="204" x2="380" y2="286"/><line x1="392" y1="204" x2="392" y2="286"/><line x1="404" y1="204" x2="404" y2="286"/><line x1="416" y1="204" x2="416" y2="286"/><line x1="428" y1="204" x2="428" y2="286"/><line x1="440" y1="204" x2="440" y2="286"/></g>
 <rect x="338.0" y="360" width="124" height="236" rx="6" fill="#FFF9F6" opacity=".94"/>
-<text x="400" y="421.36" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="4" font-weight="700" fill="#5A2F28" opacity=".7">MARIN</text>
+<text x="400" y="421.36" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="7.5" letter-spacing="2.5" font-weight="700" fill="#5A2F28" opacity=".7">WINESPRING</text>
 <line x1="386" y1="431.36" x2="414" y2="431.36" stroke="#5A2F28" opacity=".35"/>
 <text x="400" y="455.36" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#5A2F28">Balancing</text>
 <text x="400" y="479.36" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#5A2F28">Toner</text>

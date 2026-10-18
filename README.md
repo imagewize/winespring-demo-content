@@ -1,8 +1,8 @@
-# Marin demo content
+# Winespring demo content
 
 Sample skincare products and placeholder packshots for the
-[Marin](https://github.com/imagewize/marin) WooCommerce theme. The seeder is plain
-WP-CLI and works on any WooCommerce store, with or without Marin.
+[Winespring](https://github.com/imagewize/winespring) WooCommerce theme. The seeder is plain
+WP-CLI and works on any WooCommerce store, with or without Winespring.
 
 It creates 16 products in 7 categories (Moisturisers, Cleansers, Serums, Sun Care, Body,
 Toners and Masks, Kits), including 5 variable products with size options and 3 sale items.
@@ -44,4 +44,4 @@ for f in svg/*.svg; do rsvg-convert -w 1200 "$f" -o "images/$(basename "${f%.svg
 
 ## License
 
-Code: GNU GPL v3 or later, matching Marin. Artwork in `svg/` and `images/`: CC0.
+Code: GNU GPL v3 or later, matching Winespring. Artwork in `svg/` and `images/`: CC0.

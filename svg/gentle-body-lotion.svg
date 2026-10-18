@@ -15,7 +15,7 @@
 <path d="M366 196 H500 Q520 196 520 214 V222 Q520 238 500 238 H366 Z" fill="#FFFFFF"/>
 <path d="M366 196 H500 Q520 196 520 214 V222 Q520 238 500 238 H366 Z" fill="url(#glassL)"/>
 <rect x="305.0" y="380" width="190" height="214" rx="6" fill="#FBF9FD" opacity=".94"/>
-<text x="400" y="435.64" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="4" font-weight="700" fill="#3C2D52" opacity=".7">MARIN</text>
+<text x="400" y="435.64" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" letter-spacing="2.5" font-weight="700" fill="#3C2D52" opacity=".7">WINESPRING</text>
 <line x1="386" y1="445.64" x2="414" y2="445.64" stroke="#3C2D52" opacity=".35"/>
 <text x="400" y="475.64" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#3C2D52">Body</text>
 <text x="400" y="505.64" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#3C2D52">Lotion</text>
