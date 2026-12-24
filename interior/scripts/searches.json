@@ -1,0 +1,14 @@
+[
+	{ "use": "hero", "query": "warm minimal living room interior sofa sunlight", "orientation": "landscape" },
+	{ "use": "story", "query": "potter hands making ceramic bowl workshop", "orientation": "landscape" },
+	{ "use": "dining", "query": "dining table ceramic tableware linen styled", "orientation": "landscape" },
+	{ "use": "lamp", "query": "table lamp minimal interior", "orientation": "portrait" },
+	{ "use": "vase", "query": "ceramic vase neutral background", "orientation": "portrait" },
+	{ "use": "mug", "query": "handmade ceramic mug", "orientation": "portrait" },
+	{ "use": "chair", "query": "wooden lounge chair minimal", "orientation": "portrait" },
+	{ "use": "cushion", "query": "linen cushion sofa neutral", "orientation": "portrait" },
+	{ "use": "blanket", "query": "wool throw blanket folded", "orientation": "portrait" },
+	{ "use": "candle", "query": "candle minimal still life beige", "orientation": "portrait" },
+	{ "use": "bowl", "query": "stoneware bowls plates stack", "orientation": "portrait" },
+	{ "use": "table", "query": "wooden side table minimal interior", "orientation": "portrait" }
+]
